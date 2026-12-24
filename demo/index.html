@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f5f7f3" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Tempo · Interactive demo</title>
+    <link rel="icon" href="./192.png" />
+    <link rel="apple-touch-icon" href="./180.png" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <strong><i>///</i> Tempo</strong
+        ><button id="time" onclick="clockPanel()"></button
+        ><button
+          id="share"
+          onclick="sharing()"
+          aria-label="Share a plan"
+        ></button>
+      </header>
+      <section id="sandbox" aria-label="Demo controls">
+        <div class="row">
+          <b>Recovery simulator</b><small>Synthetic data</small>
+        </div>
+        <div class="scenarios">
+          <button onclick="scenario(0)">Rested</button
+          ><button onclick="scenario(1)">Fatigued</button
+          ><button onclick="scenario(2)">Depleted</button>
+        </div>
+        <p id="decision" aria-live="polite"></p>
+      </section>
+      <div id="warning"></div>
+      <div id="calendar"></div>
+      <div id="app"></div>
+    </main>
+    <nav></nav>
+    <dialog id="modal"></dialog>
+    <div role="status" id="toast"></div>
+    <script src="./icons.js"></script>
+    <script src="./plan.js"></script>
+    <script src="./groceries.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

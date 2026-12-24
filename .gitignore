@@ -1,0 +1,15 @@
+.DS_Store
+.env*
+.dev.vars*
+.wrangler/
+node_modules/
+*.log
+*.fit
+*.sqlite*
+*.db*
+*.zip
+*Private*
+*secret*
+*credential*
+*.pem
+*.key

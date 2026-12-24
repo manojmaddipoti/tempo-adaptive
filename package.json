@@ -1,0 +1,8 @@
+{
+  "name": "tempo-adaptive",
+  "private": true,
+  "version": "1.0.0",
+  "description": "An interactive training planner with a simulated wearable sync and a scheduled Worker",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test" }
+}
